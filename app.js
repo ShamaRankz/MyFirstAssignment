@@ -33,7 +33,7 @@ app.post('/api/products', (req, res) => {
     if (!name || !price || !description || !size || !color || !quantity || !weight || !durability || !style || !warranty) {
         return res.status(400).json({ error: 'All fields are required' });
     }  
-
+git 
       const newProduct = {
         id: nextId++,
          name, price, description, size, color, quantity, weight, durability, style, warranty
